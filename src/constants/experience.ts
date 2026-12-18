@@ -1,5 +1,6 @@
 import { ExerienceMiniVeiw, Experience } from "@/types/experience";
 
+// TODO: Update the experiences constant to reflect '26 experiences.
 export const EXPERIENCES: Experience[] = [
     {
         role: "Software Development Engineer Intern",
@@ -33,6 +34,7 @@ export const EXPERIENCES: Experience[] = [
     },
 ]
 
+// TODO: Maybe reverse the order? Or find a way to make the component slided all the way by default. Ref: sarthaksingh.in.
 export const MINI_EXPERIENCES: ExerienceMiniVeiw[] = [
     {
         role: "RA",
@@ -54,6 +56,14 @@ export const MINI_EXPERIENCES: ExerienceMiniVeiw[] = [
         role: "SDE Intern",
         company: "Amazon",
         period: "Summer '25",
+        icon: "pi-amazon text-white",
+        iconBg: "bg-primary-tangerine",
+        ringBg: "ring-orange-300/40"
+    },
+    {
+        role: "SDE Intern",
+        company: "Amazon",
+        period: "Summer '26",
         icon: "pi-amazon text-white",
         iconBg: "bg-primary-tangerine",
         ringBg: "ring-orange-300/40"
